@@ -1,0 +1,6 @@
+{
+  "name": "Nube Wear OS",
+  "description": "Nube personal para Wear OS con sincronización automática cifrada de extremo a extremo (E2EE) y transmisión de fotos y videos sin consumir almacenamiento del reloj.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
